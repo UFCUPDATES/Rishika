@@ -27,44 +27,44 @@ from SONALI.utils.inline import help_pannel, private_panel, start_panel
 from config import BANNED_USERS
 from strings import get_string
 
-NEXIO_VD = ["https://telegra.ph/file/89c5023101b65f21fb401.mp4",
-          "https://telegra.ph/file/bbc914cce6cce7f607641.mp4",
-          "https://telegra.ph/file/abc578ecc222d28a861ba.mp4",
-          "https://telegra.ph/file/065f40352707e9b5b7c15.mp4",
-          "https://telegra.ph/file/52ceaf02eae7eed6c9fff.mp4",
-          "https://telegra.ph/file/299108f6ac08f4e65e47a.mp4",
-          "https://telegra.ph/file/7a4e08bd04d628de71fc1.mp4",
-          "https://telegra.ph/file/0ad8b932fe5f7684f941c.mp4",
-          "https://telegra.ph/file/95ebe2065cfb1ac324a1c.mp4",
-          "https://telegra.ph/file/98cf22ccb987f9fedac5e.mp4",
-          "https://telegra.ph/file/f1b1754fc9d01998f24df.mp4",
-          "https://telegra.ph/file/421ee22ed492a7b8ce101.mp4"]
+NEXIO_VD = ["https://files.catbox.moe/vvf1ej.mp4",
+          "https://files.catbox.moe/ewc72k.mp4",
+          "https://files.catbox.moe/vvf1ej.mp4",
+          "https://files.catbox.moe/ewc72k.mp4",
+          "https://files.catbox.moe/vvf1ej.mp4",
+          "https://files.catbox.moe/ewc72k.mp4",
+          "https://files.catbox.moe/vvf1ej.mp4",
+          "https://files.catbox.moe/ewc72k.mp4",
+          "https://files.catbox.moe/vvf1ej.mp4",
+          "https://files.catbox.moe/ewc72k.mp4",
+          "https://files.catbox.moe/vvf1ej.mp4",
+          "https://files.catbox.moe/ewc72k.mp4"]
 
 HIMANSHI = [
-    "https://files.catbox.moe/jrupn9.jpg",
-    "https://files.catbox.moe/5z141p.jpg",
-    "https://files.catbox.moe/fnl0h7.jpg",
-    "https://files.catbox.moe/1lz1go.jpg",
-    "https://files.catbox.moe/avackl.jpg",
-    "https://files.catbox.moe/1yrzwz.jpg",
-    "https://files.catbox.moe/6y22qw.jpg",
-    "https://files.catbox.moe/gnnsf2.jpg",
-    "https://files.catbox.moe/ss6r60.jpg",
-    "https://files.catbox.moe/yuob18.jpg",
-    "https://files.catbox.moe/i9xrrp.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
 
-"https://files.catbox.moe/a9tx8f.jpg",
-    "https://files.catbox.moe/wlt26x.jpg",
-    "https://files.catbox.moe/c1lylh.jpg",
-    "https://files.catbox.moe/82eymp.jpg",
+"https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
+    "https://files.catbox.moe/uwmkzh.jpg",
 ]
 
 STICKERS = [  
-    "CAACAgEAAxkBAAEOAtpnzB8aRVyieCZ0WNkygpbbtI3_YQAC-gUAAjIJwUUrDoSRTa122zYE",
-    "CAACAgEAAxkBAAEOAthnzB8Y3MVOmvy_Oh3D8iby8V-19AAClQQAAhsLyEXZmJfqSdnWiDYE",
-    "CAACAgEAAxkBAAEOAtZnzB8Uesx6GApr2AlCNLZmQCiETgACswQAAozgwUX2FBzX8QQMmzYE",
-    "CAACAgEAAxkBAAEOAt1nzB8eR9Q5HAy3WsC9JWY3QFPFkAACpQQAAry3yUVbTjRNiKwMWTYE",
-    "CAACAgEAAxkBAAEOAtxnzB8dQSDNaSqlv7JzTvH0hyvM8AAC8gQAAsKBwUWj9bD__o2TqDYE",
+    "CAACAgUAAxkBAAEBVQlomyMVxIgWqJlXt8A3qXM1A2F0SQAC8hcAApMo2FTM-votZN5grR4E",
+    "CAACAgUAAxkBAAEBVQVomyLt6lUrfBqinZexWnz4HOl6QAAC_RcAAk2N2FQPqAvrBzmnFB4E",
+    "CAACAgUAAxkBAAEBVQJomyLjzGn6HBR0qg00U_Z5KuFPhAACrRcAAiWZ2VQe8gd5Mo6vPR4E",
+    "CAACAgUAAxkBAAEBVP9omyLYpD3GXTxZ2K-rKFvYQHvDpAACsRcAAiLc4FQPSOGteFJaTR4E",
+    "CAACAgUAAxkBAAEBVPpomyLIlh2RagaaYEF8gEis4Q17IwACgBYAApDK2VTv_3S15PHWIB4E",
 ]
 
 
@@ -95,7 +95,7 @@ async def progress_bar(message):
         await asyncio.sleep(0.3)  # Adjust delay for smooth updates
 
     # Final message bhejo
-    await baby.edit_text("<b>❖ Jᴀʏ sʜʀᴇᴇ ʀᴀᴍ 🚩...</b>")
+    await baby.edit_text("<b>❖ 𝐇єᴧʀ፝֠֩ᴛʙєᴧᴛ ...</b>")
     await asyncio.sleep(1)
     await baby.delete()
 
