@@ -7,7 +7,7 @@ from SONALI import app
 # Channels to enforce join
 MUST_JOIN_1 = "UFC_UPDATES"
 MUST_JOIN_2 = "ll_P_U_L_lI"
-
+MUST_JOIN_3 = "MegaLoot_Bazaar"
 # List of random images
 IMAGES = [
     "https://graph.org/file/f86b71018196c5cfe7344.jpg",
